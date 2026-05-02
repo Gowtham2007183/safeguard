@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SafeGuard — Women Safety System
 ## Complete Setup Guide
 
@@ -297,3 +298,6 @@ App handles:
 ---
 
 Built with ❤️ for women's safety.
+=======
+# safeguard
+>>>>>>> 10b615798b07e2e60f881b2fa743ad66b82628af
